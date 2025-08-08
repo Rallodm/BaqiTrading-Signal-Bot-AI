@@ -1,0 +1,7 @@
+numpy
+pandas
+requests
+telepot
+scikit-learn
+tensorflow
+flask
